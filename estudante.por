@@ -35,7 +35,7 @@ programa {
 
       //Primeira condicional: Validação de classificação indicativa(16 anos)
       se(idade <16){
-        escreva("Acesso autorizado para" cliente ".\n")
+        escreva("Acesso autorizado para", nome ,".\n")
       }
       senao{
         escreva("Acesso negado. Idade miníma permitida é 16 anos. \n")
